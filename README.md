@@ -18,11 +18,19 @@ Acredito no aprendizado contínuo, na dedicação e na capacidade de transformar
 - Em busca da minha primeira oportunidade profissional na área de tecnologia.
 - Aberto a oportunidades inclusivas e novos aprendizados.
 
+
+#
 ## 🛠️ Tecnologias em aprendizado
 
-- HTML5
-- CSS3
-- JavaScript (iniciando os estudos)
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" />
+</p>
+
+HTML5 · CSS3 · JavaScript (iniciando os estudos)
+
+
 
 ## 📚 Minha jornada
 
